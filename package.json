@@ -5,7 +5,9 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node --watch server.js",
+    "dev": "node server.js",
+    "build": "node --check server.js && node --check lib/matchmaker.js && node --check public/app.js",
+    "lint": "node --check server.js && node --check lib/matchmaker.js && node --check public/app.js",
     "test": "node --test tests/*.test.js"
   },
   "engines": {
