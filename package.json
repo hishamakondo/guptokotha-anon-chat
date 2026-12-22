@@ -1,0 +1,26 @@
+{
+  "name": "guptokotha-anon-chat",
+  "version": "1.0.0",
+  "description": "Anonymous stranger-to-stranger real-time text, voice, and video chat website without revealing identity.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "anonymous-chat",
+    "stranger-chat",
+    "websocket",
+    "webrtc",
+    "realtime"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "ws": "^8.23.4"
+  }
+}
